@@ -1,0 +1,22 @@
+
+.colorFondo{
+    background-color: #d3d3d3;
+}
+
+.miContenedor{
+    width:75%;
+    border: 5px solid #000000;
+    background: #f3f3f3;
+    margin-top: 10px;
+    overflow: auto;
+}
+
+h1, h2{
+    text-align: center;
+}
+
+.misBotones{
+    width: 100%;
+    font-size: 20px;
+    font-weight: bold;
+}
